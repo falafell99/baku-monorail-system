@@ -16,8 +16,8 @@ $$P = \frac{F}{A}$$
 Where $P$ is the pressure, $F$ is the total force (including car weight and passengers), and $A$ is the contact area of the support structure.
 
 ## Tech Stack
-* **Modeling/CAD:** (Впиши прогу, например AutoCAD, SolidWorks или Blender)
-* **Analysis:** (Например, Excel или Python для расчетов)
+* **Modeling/CAD:** AutoCAD, Blender
+* **Analysis:** Python
 * **Documentation:** LaTeX / Markdown
 
 ## Media
